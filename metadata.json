@@ -1,0 +1,7 @@
+{
+  "name": "Suolingo AI",
+  "description": "An AI-powered language learning assistant featuring real-time translation, pronunciation practice, and interactive avatars.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
